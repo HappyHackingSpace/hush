@@ -10,6 +10,8 @@ Free and open source. Everything runs on your Mac.
 
 </div>
 
+English · [Kurmancî](README.kmr.md)
+
 ---
 
 Your script sits right under the camera, so your eyes stay on the lens. It scrolls as you
